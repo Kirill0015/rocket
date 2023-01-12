@@ -56,6 +56,8 @@ INSTALLED_APPS = [
     "tailwind",
     "tailwind_theme",
     "{{ cookiecutter.project_slug }}.auth",
+    "{{ cookiecutter.project_slug }}.billing",
+    "{{ cookiecutter.project_slug }}.utils",
 ]
 
 if DEBUG is True:
